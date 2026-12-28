@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://community-game-guides.github.io/sitemap.xml

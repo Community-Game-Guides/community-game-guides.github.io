@@ -3,33 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Community Game Guides</title>
-<style>
-body{margin:0;background:#121826;color:#E8ECF4;font:17px/1.6 'Segoe UI',system-ui,sans-serif}
-main{max-width:680px;margin:0 auto;padding:48px 20px 64px}h1{font-size:2rem;line-height:1.2;margin:0 0 12px}
-h2{font-size:1.2rem;color:#FFC857;margin:32px 0 6px}a{color:#8FB8FF}nav a{margin-right:20px}li{margin:6px 0}
-nav,footer{margin-bottom:36px}footer{margin:48px 0 0;padding-top:16px;border-top:1px solid #3A4766;color:#A9B3C7}
-</style>
+<title>Community Game Guides: step-by-step guides on top of your game</title>
+<meta name="description" content="A free Windows and Android app with step-by-step game guides. Follow a guide on top of your game and tick each step with one key.">
+<link rel="canonical" href="https://community-game-guides.github.io/">
+<meta name="theme-color" content="#0d1428">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Community Game Guides">
+<meta property="og:title" content="Community Game Guides: step-by-step guides on top of your game">
+<meta property="og:description" content="A free Windows and Android app with step-by-step game guides. Follow a guide on top of your game and tick each step with one key.">
+<meta property="og:image" content="https://community-game-guides.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<nav><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></nav>
-<h1>Community Game Guides</h1>
-<p>A Windows app that shows a step-by-step walkthrough on top of your game, so you can follow a guide without leaving it.
-The app's window is titled "Game Guide Overlay".</p>
-<h2>What it does</h2>
-<ul>
-<li>Shows the current steps, tips and pictures in an overlay while you play.</li>
-<li>Lets you tick off steps with a click or a keyboard shortcut.</li>
-<li>Can open the right walkthrough when its game starts.</li>
-<li>Includes an editor for writing your own walkthroughs.</li>
+<a class="skip" href="#main">Skip to the content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img src="icon.png" width="38" height="38" alt="">Community Game Guides</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#android">Android</a><a href="#makers">Write a guide</a><a href="#faq">Questions</a></nav>
+<a class="btn small" href="#download">Download</a>
+</div></header>
+<main id="main">
+<section class="hero"><svg viewBox="0 0 1600 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111836"/><stop offset="1" stop-color="#34427f"/></linearGradient>
+<radialGradient id="b"><stop offset="0" stop-color="#ffc857" stop-opacity=".5"/><stop offset="1" stop-color="#ffc857" stop-opacity="0"/></radialGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f1530"/><stop offset="1" stop-color="#1b2450"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0h1600v800H0z"/><g fill="#fff"><circle cx="483" cy="155" r="1" opacity="0.9"/><circle cx="811" cy="245" r="1" opacity="0.4"/><circle cx="136" cy="10" r="1.3" opacity="0.9"/><circle cx="592" cy="409" r="1" opacity="0.4"/><circle cx="1065" cy="274" r="1.3" opacity="0.6"/><circle cx="1596" cy="88" r="1" opacity="0.6"/><circle cx="439" cy="13" r="1.8" opacity="0.6"/><circle cx="556" cy="99" r="1" opacity="0.6"/><circle cx="593" cy="321" r="1.8" opacity="0.6"/><circle cx="177" cy="310" r="1.3" opacity="0.9"/><circle cx="794" cy="259" r="1" opacity="0.4"/><circle cx="506" cy="242" r="1.3" opacity="0.4"/><circle cx="1121" cy="430" r="1.3" opacity="0.4"/><circle cx="597" cy="293" r="1.8" opacity="0.6"/><circle cx="1567" cy="260" r="1" opacity="0.6"/><circle cx="867" cy="306" r="1.3" opacity="0.6"/><circle cx="924" cy="82" r="1" opacity="0.6"/><circle cx="531" cy="416" r="1" opacity="0.4"/><circle cx="94" cy="236" r="1.8" opacity="0.6"/><circle cx="1062" cy="273" r="1.8" opacity="0.6"/><circle cx="1435" cy="175" r="1" opacity="0.9"/><circle cx="400" cy="34" r="1.3" opacity="0.4"/><circle cx="1300" cy="323" r="1.3" opacity="0.6"/><circle cx="376" cy="182" r="1.3" opacity="0.9"/><circle cx="1205" cy="164" r="1.8" opacity="0.9"/><circle cx="406" cy="165" r="1" opacity="0.4"/><circle cx="1450" cy="117" r="1.3" opacity="0.9"/><circle cx="1260" cy="121" r="1" opacity="0.6"/><circle cx="363" cy="148" r="1.3" opacity="0.4"/><circle cx="87" cy="182" r="1.8" opacity="0.4"/><circle cx="585" cy="376" r="1.8" opacity="0.6"/><circle cx="37" cy="165" r="1.3" opacity="0.6"/><circle cx="313" cy="396" r="1.8" opacity="0.6"/><circle cx="1270" cy="348" r="1" opacity="0.6"/><circle cx="1265" cy="98" r="1.3" opacity="0.6"/><circle cx="279" cy="128" r="1.3" opacity="0.9"/><circle cx="325" cy="169" r="1.8" opacity="0.4"/><circle cx="744" cy="22" r="1.3" opacity="0.4"/><circle cx="747" cy="401" r="1.3" opacity="0.6"/><circle cx="1170" cy="49" r="1.3" opacity="0.4"/><circle cx="868" cy="106" r="1" opacity="0.4"/><circle cx="127" cy="28" r="1.8" opacity="0.4"/><circle cx="1219" cy="346" r="1" opacity="0.9"/><circle cx="83" cy="279" r="1.3" opacity="0.9"/><circle cx="510" cy="164" r="1" opacity="0.4"/><circle cx="1083" cy="149" r="1.3" opacity="0.9"/><circle cx="410" cy="244" r="1" opacity="0.4"/><circle cx="898" cy="210" r="1.3" opacity="0.4"/><circle cx="448" cy="215" r="1.3" opacity="0.4"/><circle cx="1325" cy="219" r="1" opacity="0.6"/><circle cx="384" cy="16" r="1" opacity="0.6"/><circle cx="518" cy="124" r="1.8" opacity="0.4"/><circle cx="1581" cy="118" r="1.3" opacity="0.6"/><circle cx="290" cy="166" r="1" opacity="0.6"/><circle cx="1157" cy="59" r="1.8" opacity="0.6"/><circle cx="1337" cy="334" r="1.8" opacity="0.9"/><circle cx="82" cy="253" r="1.3" opacity="0.4"/><circle cx="880" cy="107" r="1.8" opacity="0.4"/><circle cx="689" cy="151" r="1.8" opacity="0.6"/><circle cx="1315" cy="161" r="1.3" opacity="0.9"/><circle cx="440" cy="335" r="1.8" opacity="0.6"/><circle cx="693" cy="200" r="1.3" opacity="0.4"/><circle cx="573" cy="321" r="1.8" opacity="0.4"/><circle cx="91" cy="202" r="1.8" opacity="0.4"/><circle cx="1570" cy="137" r="1.8" opacity="0.4"/><circle cx="342" cy="352" r="1.8" opacity="0.6"/><circle cx="1165" cy="241" r="1.8" opacity="0.6"/><circle cx="799" cy="111" r="1" opacity="0.4"/><circle cx="321" cy="6" r="1.8" opacity="0.6"/><circle cx="237" cy="202" r="1.3" opacity="0.4"/><circle cx="1127" cy="27" r="1" opacity="0.4"/><circle cx="1375" cy="311" r="1.3" opacity="0.9"/><circle cx="1584" cy="401" r="1.3" opacity="0.9"/><circle cx="900" cy="13" r="1" opacity="0.4"/><circle cx="1424" cy="304" r="1" opacity="0.6"/><circle cx="1148" cy="131" r="1.8" opacity="0.4"/><circle cx="84" cy="185" r="1" opacity="0.9"/><circle cx="21" cy="152" r="1.3" opacity="0.4"/><circle cx="174" cy="278" r="1.3" opacity="0.6"/><circle cx="420" cy="403" r="1.3" opacity="0.6"/><circle cx="478" cy="388" r="1.3" opacity="0.6"/><circle cx="194" cy="39" r="1" opacity="0.9"/><circle cx="749" cy="262" r="1.3" opacity="0.6"/><circle cx="1456" cy="397" r="1.3" opacity="0.4"/><circle cx="1287" cy="100" r="1.8" opacity="0.6"/><circle cx="980" cy="216" r="1" opacity="0.9"/><circle cx="342" cy="190" r="1" opacity="0.4"/><circle cx="1447" cy="76" r="1.3" opacity="0.6"/><circle cx="693" cy="132" r="1.8" opacity="0.4"/><circle cx="1455" cy="86" r="1" opacity="0.9"/></g>
+<circle cx="870" cy="330" r="330" fill="url(#b)"/><circle cx="870" cy="330" r="92" fill="#ffdf9b"/><path d="M905 245a92 92 0 0 1-20 176a108 108 0 0 0 20-176z" fill="#f3c566"/>
+<path fill="#3d4d92" d="M0 560C120 500 200 520 300 470S480 500 590 540s180-60 290-40 190-70 300-90 220 90 420 20v370H0z"/>
+<path fill="#2a3670" d="M0 640c140-70 250-20 380-60s200 30 330 20 250-60 390-30 280-60 500 10v220H0z"/>
+<g fill="url(#c)"><path d="M720 660V470h16v-16h20v16h16v-16h20v16h30v190zM918 660V470h20v-16h20v16h16v-16h20v16h26v190z"/>
+<path d="M808 660V360h14v-18h22v18h16v-18h22v18h16v-18h22v18h14v300z"/><path d="M700 660V430h72v230zM968 660V430h72v230z"/>
+<path d="M690 432l46-96 46 96zM958 432l46-96 46 96zM796 350l74-140 74 140z"/></g>
+<path fill="#c0392b" d="M871 172v38h-3v-38zM871 172l42 11-42 13z"/>
+<g fill="#ffc857"><path d="M860 420a11 11 0 0 1 22 0v30h-22zM728 490a8 8 0 0 1 16 0v22h-16zM996 490a8 8 0 0 1 16 0v22h-16z"/><path d="M846 660v-50a25 25 0 0 1 50 0v50z" opacity=".85"/></g>
+<path fill="#18204a" d="M0 690c200-60 330 10 520-30s330-20 520 0 330-50 560 0v140H0z"/>
+<path fill="#0d1428" d="M0 750c180-50 400 0 640-30s420 30 620 10 240-20 340 0v70H0z"/></svg>
+<div class="wrap"><div>
+<h1>Game guides that sit on top of your game</h1>
+<p class="lead">Community Game Guides shows a step-by-step guide over the game you are playing. Press one key to tick a step and keep going. No second screen, no switching windows.</p>
+<div class="acts"><a class="btn" data-win href="https://github.com/Community-Game-Guides/game-guides-app/releases/latest/download/GameGuides.zip">Download for Windows</a><a class="btn ghost" href="GameGuides.apk">Get the Android app</a></div>
+<p class="fine" data-ver>Free. Windows 10 or 11, 64-bit.</p>
+</div>
+<div><div class="overlay" id="demo"><div class="top"><span>Full walkthrough</span><span id="count">1/4</span></div>
+<p class="sec">The old castle</p><ol id="list"><li class="done"><span>Light the beacon at the gate<small>The torch is on the wall to your right.</small></span></li><li class="now"><span>Take the left stairs to the tower<small>The key is in the chest behind the banner.</small></span></li><li class=""><span>Open the locked door on the bridge<small>Use the key from the chest.</small></span></li><li class=""><span>Save before the boss<small>There is a campfire next to the door.</small></span></li></ol>
+<div class="keys"><button type="button" id="done">✓ Done (F8)</button><button type="button" id="undo">Undo (F7)</button></div></div>
+<p class="try" id="say" aria-live="polite">Try it: click Done, or press F8.</p></div></div>
+</section>
+
+<section class="band" id="how"><div class="wrap">
+<div class="head"><h2>From download to first step in minutes</h2></div>
+<ol class="steps">
+<li><h3>Pick a guide</h3><p>Choose your game and see who wrote each guide, how players rated it and when it was last updated.</p></li>
+<li><h3>Make it active</h3><p>Download it and click Make active. You can keep several guides for the same game and switch between them.</p></li>
+<li><h3>Start your game</h3><p>For games with auto detection, the guide opens by itself. For any other game, click Launch.</p></li>
+</ol>
+<figure class="wide"><img src="app-window.webp" width="2040" height="1140" alt="The Windows app: games on the left, guides for the chosen game in the middle, and a preview of the guide's steps on the right." loading="lazy"><figcaption>The Windows app, shown with made-up games and guides.</figcaption></figure>
+</div></section>
+
+<section class="band indigo"><div class="wrap split">
+<div><h2>Made to stay out of the way</h2>
+<ul class="plain" style="margin-top:30px">
+<li><b>It remembers where you were</b><span class="soft">Close the game mid-chapter and the overlay opens at the same step next time.</span></li>
+<li><b>Move it, resize it, fade it</b><span class="soft">Fade the window until only the text is left over your game.</span></li>
+<li><b>Hide the DLC you don't own</b><span class="soft">Guides can mark which steps belong to a DLC, so you can leave them out.</span></li>
+<li><b>Pictures when words aren't enough</b><span class="soft">Click a screenshot in the overlay to see it large.</span></li>
+</ul></div>
+<dl class="keys">
+<div><dt><kbd>F8</kbd></dt><dd>Tick the current step</dd></div>
+<div><dt><kbd>F7</kbd></dt><dd>Undo the last tick</dd></div>
+<div><dt><kbd>F6</kbd></dt><dd>Show or hide the overlay</dd></div>
+<div><dt><kbd>F10</kbd></dt><dd>Use the mouse on the overlay. Press again to go back to the game</dd></div>
+<div><dt><kbd>Shift</kbd> + scroll</dt><dd>Fade the window, in mouse mode</dd></div>
+<div><dt><kbd>Ctrl</kbd> + scroll</dt><dd>Change the text size, in mouse mode</dd></div>
+<div><dt><kbd>F11</kbd></dt><dd>Close the guide</dd></div>
+<div><dt>Your own keys</dt><dd>Every function key above can be changed in Settings</dd></div>
+</dl></div></section>
+
+<section class="band teal" id="android"><div class="wrap split" style="align-items:center">
+<div><h2>Playing on a console? Keep the guide on your phone</h2>
+<p class="soft" style="font-size:19px;margin:18px 0 28px">The Android app has the same guides for PlayStation, Xbox, Switch and PC games. Read one step at a time or see the whole list, with pictures.</p>
+<ul class="plain">
+<li><b>Your progress follows you</b><span class="soft">Sign in with Google on both, and steps you tick on the PC are ticked on the phone too.</span></li>
+<li><b>Works without a connection</b><span class="soft">Downloaded guides stay on your phone.</span></li>
 </ul>
-<h2>Why it offers Google sign-in</h2>
-<p>Signing in is optional. If you do, the steps you ticked are saved in a hidden folder that belongs to this app in your own
-Google Drive, so your progress follows you to your other PCs. The app uses your email address to show which account is signed
-in. It can't see your other Drive files. Everything except sync works without an account.</p>
-<p>Read the <a href="privacy.html">privacy policy</a> for the details.</p>
-<footer>Community Game Guides is an independent project. It is not affiliated with Google or with any game publisher.</footer>
+<p style="margin-top:32px"><a class="btn" href="GameGuides.apk">Get the Android app</a></p></div>
+<div class="phone"><img src="phone.webp" width="720" height="1480" alt="The Android app showing a guide as a list of steps, with the first step ticked." loading="lazy"></div>
+</div></section>
+
+<section class="band gold" id="makers"><div class="wrap">
+<div class="head"><h2>Know a game inside out? Write its guide</h2>
+<p>The Windows app has a guide editor. Add sections, steps, tips and your own screenshots, try the guide in the overlay, then submit it. A moderator reads every guide players send in before it goes online.</p></div>
+<div class="split">
+<div><h3>Please do</h3><ul><li>Write it yourself, from your own play-through.</li><li>Use only screenshots you captured in the game.</li><li>Keep each step short, and put extra help in the tips.</li><li>Update your guide when players suggest corrections.</li></ul></div>
+<div><h3>Please don't</h3><ul><li>Use AI, such as ChatGPT, to write your guide.</li><li>Copy from another website, video or book, even reworded.</li><li>Use pictures from the internet.</li></ul><p style="margin-top:14px">Submitted guides that turn out to be copied or AI-made are removed.</p></div>
+</div></div></section>
+
+<section class="band" id="download"><div class="wrap">
+<div class="head"><h2>Download</h2><p>Both apps are free. You don't need an account to browse, download or follow guides.</p></div>
+<div class="how">
+<div class="get"><h3>Windows</h3><p class="meta" data-ver>Windows 10 or 11, 64-bit</p>
+<ol><li>Download the zip file.</li><li>Right-click it, choose Extract All, and put the folder where you want to keep it.</li><li>Open the folder and start Community Game Guides.exe.</li></ol>
+<p class="meta">Windows may say it protected your PC, because the app is new and not signed with a paid certificate. Click More info, then Run anyway.</p>
+<a class="btn" data-win href="https://github.com/Community-Game-Guides/game-guides-app/releases/latest/download/GameGuides.zip" style="margin-top:auto">Download for Windows</a></div>
+<div class="get"><h3>Android</h3><p class="meta">Version 0.9.1, 0.2 MB, Android 7 or newer</p>
+<ol><li>Open this page on your phone and download the app.</li><li>Tap the downloaded file. If Android asks, allow your browser to install apps.</li><li>Tap Install.</li></ol>
+<p class="meta">The app is not on Google Play, so your phone may show a warning. Android may need extra steps in some countries.</p>
+<a class="btn" href="GameGuides.apk" style="margin-top:auto">Download for Android</a></div>
+</div></div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="wrap faq">
+<h2>Questions</h2><div>
+<details><summary>I can't see the overlay in my game</summary><p>Set the game to borderless or windowed mode in its video settings. A game in exclusive full screen can cover the overlay.</p></details>
+<details><summary>Can I use it in online games?</summary><p>The app doesn't change your game's files. Some online games use anti-cheat software, though, and each one has its own rules about overlays. For games marked as online, the overlay stays closed until you open it yourself. Check the game's rules first.</p></details>
+<details><summary>Do I need to sign in?</summary><p>No. Signing in with Google syncs your progress and settings between devices, raises your daily download limit, and lets you rate guides, send corrections and publish your own.</p></details>
+<details><summary>What does the app know about me?</summary><p>If you sign in, the guide server keeps your Google account ID and the nickname you choose, not your email address. Your progress is saved in your own Google Drive. The <a href="privacy.html">privacy policy</a> explains it all.</p></details>
+<details><summary>How do updates work?</summary><p>The Windows app updates itself while you are not playing. You can choose to be asked first in Settings. For the Android app, download the new version here and install it over the old one. Your guides and progress stay.</p></details>
+<details><summary>My game isn't in the list</summary><p>You can still write a guide for it. When you create the guide, tick “I can't find my game in the list” and type its full name. The moderators add the game when they accept your guide.</p></details>
+<details><summary>I found my work copied in a guide</summary><p>Select the guide in the Windows app, click Report guide and choose Copyright claim, with a link to your original. You can also write to the contact address in the <a href="terms.html#contact">terms of service</a>.</p></details>
+<details><summary>How do I remove the app?</summary><p>On Windows, turn off Start with Windows in Settings if you use it, quit the app and delete its folder and shortcuts. Your guides, progress and settings are in that folder. On Android, uninstall it like any other app.</p></details>
+</div></div></section>
+
+<section class="band indigo"><div class="wrap kofi"><div><h2>Help keep it running</h2><p>The apps and all the guides are free. Tips pay for the servers, moderation and new guides. Nothing is locked behind them.</p></div>
+<a class="btn" href="https://ko-fi.com/communitygameguides">Support us on Ko-fi</a></div></section>
 </main>
+<footer><div class="wrap">
+<p>Community Game Guides is an independent project. It is not affiliated with Google or with any game publisher. Game names and artwork belong to their owners.</p>
+<nav aria-label="Footer"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://ko-fi.com/communitygameguides">Ko-fi</a></nav>
+</div></footer>
+<script>
+{
+  // The small overlay demo
+  const items = [...document.querySelectorAll("#list li")], say = document.getElementById("say");
+  const tryIt = matchMedia("(hover: none)").matches ? "Try it: tap Done." : "Try it: click Done, or press F8.";
+  let at = 1;
+  const draw = () => {
+    items.forEach((li, i) => { li.className = i < at ? "done" : i === at ? "now" : ""; });
+    document.getElementById("count").textContent = `${at}/${items.length}`;
+    say.textContent = at === items.length ? "All done. That is how it works in the game." : tryIt;
+  };
+  const move = (by) => { at = Math.min(items.length, Math.max(0, at + by)); draw(); };
+  draw();
+  document.getElementById("done").onclick = () => move(1);
+  document.getElementById("undo").onclick = () => move(-1);
+  addEventListener("keydown", (e) => {
+    if (e.key !== "F8" && e.key !== "F7") return;
+    const box = document.getElementById("demo").getBoundingClientRect();
+    if (box.bottom < 0 || box.top > innerHeight) return; // the demo is not on the screen: leave the keys alone
+    e.preventDefault();
+    move(e.key === "F8" ? 1 : -1);
+  });
+
+  // Shows the newest version. Until the first release is out, the Windows buttons say so instead of leading to an error.
+  fetch("https://api.github.com/repos/Community-Game-Guides/game-guides-app/releases/latest").then(async (r) => {
+    if (r.status === 404) {
+      document.querySelectorAll("[data-win]").forEach((a) => { a.removeAttribute("href"); a.textContent = "Windows app: coming soon"; });
+      return;
+    }
+    if (!r.ok) return;
+    const release = await r.json(), zip = (release.assets || []).find((a) => a.name === "GameGuides.zip");
+    if (!zip) return;
+    const version = String(release.tag_name).replace(/^v/i, ""), size = Math.round(zip.size / 1e6);
+    document.querySelectorAll("[data-ver]").forEach((p) => { p.textContent = `Version ${version}, ${size} MB. Windows 10 or 11, 64-bit.`; });
+  }).catch(() => {});
+}
+</script>
 </body>
 </html>
